@@ -1,0 +1,8 @@
+.terragrunt-cache/
+.terraform/
+.claude/settings.local.json
+
+# .terraform.lock.hcl is intentionally NOT ignored — commit it to pin providers.
+*.tfstate
+*.tfstate.*
+*.tfplan
